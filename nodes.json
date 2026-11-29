@@ -3,87 +3,87 @@
     "id": "us-1",
     "name": "⬆️ Update in Google Play · United States",
     "country": "US",
-    "ip": "198.16.113.218",
+    "ip": "50.7.245.218",
     "port": 2088,
-    "ms": 208
+    "ms": 223
   },
   {
     "id": "us-1",
     "name": "⬆️ Update in Google Play · United States",
     "country": "US",
-    "ip": "50.7.245.204",
-    "port": 2088,
-    "ms": 208
-  },
-  {
-    "id": "ca-1",
-    "name": "⬆️ Update in Google Play · Canada",
-    "country": "CA",
-    "ip": "50.7.245.205",
-    "port": 2093,
-    "ms": 176
-  },
-  {
-    "id": "ca-1",
-    "name": "⬆️ Update in Google Play · Canada",
-    "country": "CA",
     "ip": "50.7.245.212",
+    "port": 2088,
+    "ms": 226
+  },
+  {
+    "id": "ca-1",
+    "name": "⬆️ Update in Google Play · Canada",
+    "country": "CA",
+    "ip": "50.7.245.218",
     "port": 2093,
-    "ms": 177
+    "ms": 191
+  },
+  {
+    "id": "ca-1",
+    "name": "⬆️ Update in Google Play · Canada",
+    "country": "CA",
+    "ip": "50.7.245.220",
+    "port": 2093,
+    "ms": 192
   },
   {
     "id": "nl-1",
     "name": "⬆️ Update in Google Play · Netherlands",
     "country": "NL",
-    "ip": "213.152.165.198",
-    "port": 2083,
-    "ms": 98
-  },
-  {
-    "id": "nl-1",
-    "name": "⬆️ Update in Google Play · Netherlands",
-    "country": "NL",
-    "ip": "213.152.165.197",
-    "port": 2053,
-    "ms": 98
-  },
-  {
-    "id": "fr-1",
-    "name": "⬆️ Update in Google Play · France",
-    "country": "FR",
-    "ip": "50.7.245.220",
-    "port": 2053,
-    "ms": 79
-  },
-  {
-    "id": "fr-1",
-    "name": "⬆️ Update in Google Play · France",
-    "country": "FR",
-    "ip": "50.7.245.220",
-    "port": 2083,
-    "ms": 79
-  },
-  {
-    "id": "de-1",
-    "name": "⬆️ Update in Google Play · Germany",
-    "country": "DE",
-    "ip": "50.7.86.205",
-    "port": 2053,
-    "ms": 86
-  },
-  {
-    "id": "de-1",
-    "name": "⬆️ Update in Google Play · Germany",
-    "country": "DE",
-    "ip": "50.7.86.210",
+    "ip": "213.152.165.195",
     "port": 443,
-    "ms": 87
+    "ms": 110
+  },
+  {
+    "id": "nl-1",
+    "name": "⬆️ Update in Google Play · Netherlands",
+    "country": "NL",
+    "ip": "213.152.165.206",
+    "port": 2053,
+    "ms": 111
+  },
+  {
+    "id": "fr-1",
+    "name": "⬆️ Update in Google Play · France",
+    "country": "FR",
+    "ip": "50.7.245.218",
+    "port": 2083,
+    "ms": 92
+  },
+  {
+    "id": "fr-1",
+    "name": "⬆️ Update in Google Play · France",
+    "country": "FR",
+    "ip": "50.7.245.205",
+    "port": 2083,
+    "ms": 93
+  },
+  {
+    "id": "de-1",
+    "name": "⬆️ Update in Google Play · Germany",
+    "country": "DE",
+    "ip": "50.7.156.122",
+    "port": 443,
+    "ms": 100
+  },
+  {
+    "id": "de-1",
+    "name": "⬆️ Update in Google Play · Germany",
+    "country": "DE",
+    "ip": "50.7.156.126",
+    "port": 2053,
+    "ms": 100
   },
   {
     "id": "sg-1",
     "name": "⬆️ Update in Google Play · Singapore",
     "country": "SG",
-    "ip": "67.159.49.29",
+    "ip": "67.159.49.27",
     "port": 2053,
     "ms": 223
   },
@@ -91,56 +91,56 @@
     "id": "sg-1",
     "name": "⬆️ Update in Google Play · Singapore",
     "country": "SG",
-    "ip": "50.7.252.50",
-    "port": 2053,
+    "ip": "67.159.49.30",
+    "port": 2083,
     "ms": 224
   },
   {
     "id": "jp-1",
     "name": "⬆️ Update in Google Play · Japan",
     "country": "JP",
-    "ip": "50.7.44.29",
-    "port": 2083,
+    "ip": "50.7.44.22",
+    "port": 2053,
     "ms": 165
   },
   {
     "id": "jp-1",
     "name": "⬆️ Update in Google Play · Japan",
     "country": "JP",
-    "ip": "50.7.44.19",
-    "port": 2083,
+    "ip": "50.7.44.30",
+    "port": 443,
     "ms": 165
   },
   {
     "id": "hk-1",
     "name": "⬆️ Update in Google Play · Hong Kong",
     "country": "HK",
-    "ip": "50.7.44.18",
+    "ip": "50.7.44.22",
     "port": 2091,
-    "ms": 238
+    "ms": 241
   },
   {
     "id": "hk-1",
     "name": "⬆️ Update in Google Play · Hong Kong",
     "country": "HK",
-    "ip": "50.7.44.28",
+    "ip": "50.7.44.19",
     "port": 2091,
-    "ms": 238
+    "ms": 243
   },
   {
     "id": "es-1",
     "name": "⬆️ Update in Google Play · Spain",
     "country": "ES",
-    "ip": "67.159.47.235",
-    "port": 2083,
-    "ms": 115
-  },
-  {
-    "id": "es-1",
-    "name": "⬆️ Update in Google Play · Spain",
-    "country": "ES",
-    "ip": "67.159.47.234",
+    "ip": "67.159.47.236",
     "port": 443,
-    "ms": 115
+    "ms": 129
+  },
+  {
+    "id": "es-1",
+    "name": "⬆️ Update in Google Play · Spain",
+    "country": "ES",
+    "ip": "67.159.46.130",
+    "port": 443,
+    "ms": 129
   }
 ]
