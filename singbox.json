@@ -30,10 +30,10 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.245.202-2088",
-      "server": "50.7.245.202",
+      "tag": "us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.245.219-2088",
+      "server": "50.7.245.219",
       "server_port": 2088,
-      "uuid": "96df528d-176e-4532-8185-9d9e3e8dd8d9",
+      "uuid": "3fbeeb79-3e6b-44b1-be9b-ebd5b8dab4e9",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -52,32 +52,32 @@
     },
     {
       "type": "vless",
-      "tag": "us-1-⬆️UpdateinGooglePlay·UnitedStates-198.16.113.220-2088",
-      "server": "198.16.113.220",
-      "server_port": 2088,
-      "uuid": "96df528d-176e-4532-8185-9d9e3e8dd8d9",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo",
-          "short_id": "66d62ef550107695"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "type": "vless",
-      "tag": "ca-1-⬆️UpdateinGooglePlay·Canada-198.16.113.218-2093",
+      "tag": "us-1-⬆️UpdateinGooglePlay·UnitedStates-198.16.113.218-2088",
       "server": "198.16.113.218",
+      "server_port": 2088,
+      "uuid": "3fbeeb79-3e6b-44b1-be9b-ebd5b8dab4e9",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo",
+          "short_id": "66d62ef550107695"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
+      "tag": "ca-1-⬆️UpdateinGooglePlay·Canada-198.16.113.221-2093",
+      "server": "198.16.113.221",
       "server_port": 2093,
-      "uuid": "85e22425-57d8-4afb-b97d-e413d61de4b4",
+      "uuid": "cf5d90fe-4696-4c2b-9a3d-507daa6ddfe6",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -96,10 +96,10 @@
     },
     {
       "type": "vless",
-      "tag": "ca-1-⬆️UpdateinGooglePlay·Canada-50.7.245.218-2093",
-      "server": "50.7.245.218",
+      "tag": "ca-1-⬆️UpdateinGooglePlay·Canada-50.7.245.205-2093",
+      "server": "50.7.245.205",
       "server_port": 2093,
-      "uuid": "85e22425-57d8-4afb-b97d-e413d61de4b4",
+      "uuid": "cf5d90fe-4696-4c2b-9a3d-507daa6ddfe6",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -118,10 +118,10 @@
     },
     {
       "type": "vless",
-      "tag": "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.201-2083",
-      "server": "213.152.165.201",
-      "server_port": 2083,
-      "uuid": "9e19efd4-eee1-4aad-86bb-f9d5e3488aef",
+      "tag": "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.196-443",
+      "server": "213.152.165.196",
+      "server_port": 443,
+      "uuid": "06561db0-2f07-4119-9374-cde82b80f743",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -140,10 +140,10 @@
     },
     {
       "type": "vless",
-      "tag": "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.204-443",
-      "server": "213.152.165.204",
-      "server_port": 443,
-      "uuid": "9e19efd4-eee1-4aad-86bb-f9d5e3488aef",
+      "tag": "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.196-2053",
+      "server": "213.152.165.196",
+      "server_port": 2053,
+      "uuid": "06561db0-2f07-4119-9374-cde82b80f743",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -162,10 +162,10 @@
     },
     {
       "type": "vless",
-      "tag": "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.220-443",
-      "server": "50.7.245.220",
-      "server_port": 443,
-      "uuid": "47d89f35-232f-4d12-99db-f2bbe4c0fc74",
+      "tag": "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.222-2053",
+      "server": "50.7.245.222",
+      "server_port": 2053,
+      "uuid": "1bff2cd8-4bde-4843-a3a8-d10d8ea0b0a2",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -184,10 +184,10 @@
     },
     {
       "type": "vless",
-      "tag": "fr-1-⬆️UpdateinGooglePlay·France-198.16.113.220-2083",
-      "server": "198.16.113.220",
+      "tag": "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.222-2083",
+      "server": "50.7.245.222",
       "server_port": 2083,
-      "uuid": "47d89f35-232f-4d12-99db-f2bbe4c0fc74",
+      "uuid": "1bff2cd8-4bde-4843-a3a8-d10d8ea0b0a2",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -206,10 +206,10 @@
     },
     {
       "type": "vless",
-      "tag": "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.214-443",
-      "server": "50.7.86.214",
+      "tag": "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.206-443",
+      "server": "50.7.86.206",
       "server_port": 443,
-      "uuid": "2d6e03ad-72d0-4527-946a-79004ef8c1ea",
+      "uuid": "6cfa598c-eecd-4e87-827d-4c113945099a",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -228,76 +228,76 @@
     },
     {
       "type": "vless",
-      "tag": "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.214-2083",
-      "server": "50.7.86.214",
+      "tag": "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.210-443",
+      "server": "50.7.86.210",
+      "server_port": 443,
+      "uuid": "6cfa598c-eecd-4e87-827d-4c113945099a",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs",
+          "short_id": "55986a94e2228791"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
+      "tag": "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-443",
+      "server": "67.159.49.35",
+      "server_port": 443,
+      "uuid": "ae34acc1-a004-4a10-9f45-188940549fd8",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34",
+          "short_id": "deccc6fac1ddb0ff"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
+      "tag": "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-2053",
+      "server": "67.159.49.35",
+      "server_port": 2053,
+      "uuid": "ae34acc1-a004-4a10-9f45-188940549fd8",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34",
+          "short_id": "deccc6fac1ddb0ff"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
+      "tag": "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-2083",
+      "server": "50.7.159.146",
       "server_port": 2083,
-      "uuid": "2d6e03ad-72d0-4527-946a-79004ef8c1ea",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs",
-          "short_id": "55986a94e2228791"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "type": "vless",
-      "tag": "sg-1-⬆️UpdateinGooglePlay·Singapore-50.7.252.50-443",
-      "server": "50.7.252.50",
-      "server_port": 443,
-      "uuid": "4163c014-3f4f-473d-8f6d-aca495130ed0",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34",
-          "short_id": "deccc6fac1ddb0ff"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "type": "vless",
-      "tag": "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.38-2053",
-      "server": "67.159.49.38",
-      "server_port": 2053,
-      "uuid": "4163c014-3f4f-473d-8f6d-aca495130ed0",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34",
-          "short_id": "deccc6fac1ddb0ff"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "type": "vless",
-      "tag": "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-443",
-      "server": "50.7.159.146",
-      "server_port": 443,
-      "uuid": "986e84a5-72e1-44cb-8513-e406db209c81",
+      "uuid": "c812534f-05b9-4d1f-997d-f9c2d3492a46",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -316,10 +316,10 @@
     },
     {
       "type": "vless",
-      "tag": "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-2053",
-      "server": "50.7.159.146",
+      "tag": "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.30-2053",
+      "server": "50.7.44.30",
       "server_port": 2053,
-      "uuid": "986e84a5-72e1-44cb-8513-e406db209c81",
+      "uuid": "c812534f-05b9-4d1f-997d-f9c2d3492a46",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -338,10 +338,10 @@
     },
     {
       "type": "vless",
-      "tag": "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.20-2091",
-      "server": "50.7.44.20",
+      "tag": "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.30-2091",
+      "server": "50.7.44.30",
       "server_port": 2091,
-      "uuid": "75ae5752-5e22-4895-a22f-e3f1c1debf98",
+      "uuid": "a8216ba3-c3a2-4e5d-94c5-e0e2f094b87e",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -360,10 +360,10 @@
     },
     {
       "type": "vless",
-      "tag": "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.19-2091",
-      "server": "50.7.44.19",
+      "tag": "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.22-2091",
+      "server": "50.7.44.22",
       "server_port": 2091,
-      "uuid": "75ae5752-5e22-4895-a22f-e3f1c1debf98",
+      "uuid": "a8216ba3-c3a2-4e5d-94c5-e0e2f094b87e",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -382,10 +382,10 @@
     },
     {
       "type": "vless",
-      "tag": "es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.235-443",
-      "server": "67.159.47.235",
+      "tag": "es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.130-443",
+      "server": "67.159.46.130",
       "server_port": 443,
-      "uuid": "35fb53c9-9ccd-4426-8852-eec29525cc95",
+      "uuid": "93c862ab-4455-40cb-b7ef-d0107c7d8e6d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -404,10 +404,10 @@
     },
     {
       "type": "vless",
-      "tag": "es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.238-2083",
-      "server": "67.159.47.238",
-      "server_port": 2083,
-      "uuid": "35fb53c9-9ccd-4426-8852-eec29525cc95",
+      "tag": "es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.131-2053",
+      "server": "67.159.46.131",
+      "server_port": 2053,
+      "uuid": "93c862ab-4455-40cb-b7ef-d0107c7d8e6d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -428,24 +428,24 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.245.202-2088",
-        "us-1-⬆️UpdateinGooglePlay·UnitedStates-198.16.113.220-2088",
-        "ca-1-⬆️UpdateinGooglePlay·Canada-198.16.113.218-2093",
-        "ca-1-⬆️UpdateinGooglePlay·Canada-50.7.245.218-2093",
-        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.201-2083",
-        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.204-443",
-        "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.220-443",
-        "fr-1-⬆️UpdateinGooglePlay·France-198.16.113.220-2083",
-        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.214-443",
-        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.214-2083",
-        "sg-1-⬆️UpdateinGooglePlay·Singapore-50.7.252.50-443",
-        "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.38-2053",
-        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-443",
-        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-2053",
-        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.20-2091",
-        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.19-2091",
-        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.235-443",
-        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.238-2083"
+        "us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.245.219-2088",
+        "us-1-⬆️UpdateinGooglePlay·UnitedStates-198.16.113.218-2088",
+        "ca-1-⬆️UpdateinGooglePlay·Canada-198.16.113.221-2093",
+        "ca-1-⬆️UpdateinGooglePlay·Canada-50.7.245.205-2093",
+        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.196-443",
+        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.196-2053",
+        "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.222-2053",
+        "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.222-2083",
+        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.206-443",
+        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.210-443",
+        "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-443",
+        "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-2053",
+        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-2083",
+        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.30-2053",
+        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.30-2091",
+        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.22-2091",
+        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.130-443",
+        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.131-2053"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -456,8 +456,8 @@
       "type": "urltest",
       "tag": "r-CA",
       "outbounds": [
-        "ca-1-⬆️UpdateinGooglePlay·Canada-198.16.113.218-2093",
-        "ca-1-⬆️UpdateinGooglePlay·Canada-50.7.245.218-2093"
+        "ca-1-⬆️UpdateinGooglePlay·Canada-198.16.113.221-2093",
+        "ca-1-⬆️UpdateinGooglePlay·Canada-50.7.245.205-2093"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -468,8 +468,8 @@
       "type": "urltest",
       "tag": "r-DE",
       "outbounds": [
-        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.214-443",
-        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.214-2083"
+        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.206-443",
+        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.210-443"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -480,8 +480,8 @@
       "type": "urltest",
       "tag": "r-ES",
       "outbounds": [
-        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.235-443",
-        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.238-2083"
+        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.130-443",
+        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.131-2053"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -492,8 +492,8 @@
       "type": "urltest",
       "tag": "r-FR",
       "outbounds": [
-        "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.220-443",
-        "fr-1-⬆️UpdateinGooglePlay·France-198.16.113.220-2083"
+        "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.222-2053",
+        "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.222-2083"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -504,8 +504,8 @@
       "type": "urltest",
       "tag": "r-HK",
       "outbounds": [
-        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.20-2091",
-        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.19-2091"
+        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.30-2091",
+        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.22-2091"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -516,8 +516,8 @@
       "type": "urltest",
       "tag": "r-JP",
       "outbounds": [
-        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-443",
-        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-2053"
+        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-2083",
+        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.30-2053"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -528,8 +528,8 @@
       "type": "urltest",
       "tag": "r-NL",
       "outbounds": [
-        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.201-2083",
-        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.204-443"
+        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.196-443",
+        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.196-2053"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -540,8 +540,8 @@
       "type": "urltest",
       "tag": "r-SG",
       "outbounds": [
-        "sg-1-⬆️UpdateinGooglePlay·Singapore-50.7.252.50-443",
-        "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.38-2053"
+        "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-443",
+        "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-2053"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -552,8 +552,8 @@
       "type": "urltest",
       "tag": "r-US",
       "outbounds": [
-        "us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.245.202-2088",
-        "us-1-⬆️UpdateinGooglePlay·UnitedStates-198.16.113.220-2088"
+        "us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.245.219-2088",
+        "us-1-⬆️UpdateinGooglePlay·UnitedStates-198.16.113.218-2088"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -564,12 +564,12 @@
       "type": "urltest",
       "tag": "asia",
       "outbounds": [
-        "sg-1-⬆️UpdateinGooglePlay·Singapore-50.7.252.50-443",
-        "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.38-2053",
-        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-443",
-        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-2053",
-        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.20-2091",
-        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.19-2091"
+        "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-443",
+        "sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-2053",
+        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.159.146-2083",
+        "jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.30-2053",
+        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.30-2091",
+        "hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.44.22-2091"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -580,18 +580,18 @@
       "type": "urltest",
       "tag": "west",
       "outbounds": [
-        "us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.245.202-2088",
-        "us-1-⬆️UpdateinGooglePlay·UnitedStates-198.16.113.220-2088",
-        "ca-1-⬆️UpdateinGooglePlay·Canada-198.16.113.218-2093",
-        "ca-1-⬆️UpdateinGooglePlay·Canada-50.7.245.218-2093",
-        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.201-2083",
-        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.204-443",
-        "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.220-443",
-        "fr-1-⬆️UpdateinGooglePlay·France-198.16.113.220-2083",
-        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.214-443",
-        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.214-2083",
-        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.235-443",
-        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.238-2083"
+        "us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.245.219-2088",
+        "us-1-⬆️UpdateinGooglePlay·UnitedStates-198.16.113.218-2088",
+        "ca-1-⬆️UpdateinGooglePlay·Canada-198.16.113.221-2093",
+        "ca-1-⬆️UpdateinGooglePlay·Canada-50.7.245.205-2093",
+        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.196-443",
+        "nl-1-⬆️UpdateinGooglePlay·Netherlands-213.152.165.196-2053",
+        "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.222-2053",
+        "fr-1-⬆️UpdateinGooglePlay·France-50.7.245.222-2083",
+        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.206-443",
+        "de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.210-443",
+        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.130-443",
+        "es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.131-2053"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "3m",
