@@ -2,10 +2,12 @@
 # 用法示例（raw 直链）：
 #   https://raw.githubusercontent.com/<用户>/<仓库>/main/by-region/hk.txt
 
+AT    2 条  by-region/at.txt
 CA    2 条  by-region/ca.txt
 DE    2 条  by-region/de.txt
 ES    2 条  by-region/es.txt
 FR    2 条  by-region/fr.txt
+GB    2 条  by-region/gb.txt
 HK    2 条  by-region/hk.txt
 JP    2 条  by-region/jp.txt
 NL    2 条  by-region/nl.txt
