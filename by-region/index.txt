@@ -9,7 +9,9 @@ ES    2 条  by-region/es.txt
 FR    2 条  by-region/fr.txt
 GB    2 条  by-region/gb.txt
 HK    2 条  by-region/hk.txt
+IE    2 条  by-region/ie.txt
 JP    2 条  by-region/jp.txt
 NL    2 条  by-region/nl.txt
+PL    2 条  by-region/pl.txt
 SG    2 条  by-region/sg.txt
 US    2 条  by-region/us.txt
