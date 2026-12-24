@@ -1,51 +1,37 @@
 proxies:
-  - name: us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.155.172-2088
-    type: vless
-    server: 50.7.155.172
-    port: 2088
-    uuid: 8d150a62-4345-4034-b3b4-117e5493d22a
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo
-      short-id: 66d62ef550107695
-    flow: xtls-rprx-vision
-  - name: us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.226.214-2088
-    type: vless
-    server: 50.7.226.214
-    port: 2088
-    uuid: 8d150a62-4345-4034-b3b4-117e5493d22a
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo
-      short-id: 66d62ef550107695
-    flow: xtls-rprx-vision
-  - name: ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.253-2093
-    type: vless
-    server: 50.7.4.253
-    port: 2093
-    uuid: ccc93579-9509-44f1-9c18-bac386d74c37
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
-      short-id: 8a9725533854a7e8
-    flow: xtls-rprx-vision
-  - name: ca-1-⬆️UpdateinGooglePlay·Canada-50.7.5.234-2093
+  - name: us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.5.234-2088
     type: vless
     server: 50.7.5.234
+    port: 2088
+    uuid: cd83c069-6b72-41ee-aea3-91ba57d084e4
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo
+      short-id: 66d62ef550107695
+    flow: xtls-rprx-vision
+  - name: us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.5.235-2088
+    type: vless
+    server: 50.7.5.235
+    port: 2088
+    uuid: cd83c069-6b72-41ee-aea3-91ba57d084e4
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo
+      short-id: 66d62ef550107695
+    flow: xtls-rprx-vision
+  - name: ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.252-2093
+    type: vless
+    server: 50.7.4.252
     port: 2093
-    uuid: ccc93579-9509-44f1-9c18-bac386d74c37
+    uuid: f3d4d7dc-dc6b-4ba9-a72a-8b6266c8f28a
     udp: true
     tls: true
     network: tcp
@@ -54,12 +40,40 @@ proxies:
     reality-opts:
       public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
       short-id: 8a9725533854a7e8
+    flow: xtls-rprx-vision
+  - name: ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.250-2093
+    type: vless
+    server: 50.7.4.250
+    port: 2093
+    uuid: f3d4d7dc-dc6b-4ba9-a72a-8b6266c8f28a
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
+      short-id: 8a9725533854a7e8
+    flow: xtls-rprx-vision
+  - name: nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.4.251-2087
+    type: vless
+    server: 50.7.4.251
+    port: 2087
+    uuid: e6f04cb3-dbe0-45d9-9e94-f51eac1941ae
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: x3V7PB2__QEKcDuE5SgVoe0IgcbxdqOXXr0ai85s-C0
+      short-id: 906609ffc9e8d9fe
     flow: xtls-rprx-vision
   - name: nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.5.236-2087
     type: vless
     server: 50.7.5.236
     port: 2087
-    uuid: 052b3e6c-7dcf-4f01-b3ea-5c3616537610
+    uuid: e6f04cb3-dbe0-45d9-9e94-f51eac1941ae
     udp: true
     tls: true
     network: tcp
@@ -69,277 +83,263 @@ proxies:
       public-key: x3V7PB2__QEKcDuE5SgVoe0IgcbxdqOXXr0ai85s-C0
       short-id: 906609ffc9e8d9fe
     flow: xtls-rprx-vision
-  - name: nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.5.237-2087
-    type: vless
-    server: 50.7.5.237
-    port: 2087
-    uuid: 052b3e6c-7dcf-4f01-b3ea-5c3616537610
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: x3V7PB2__QEKcDuE5SgVoe0IgcbxdqOXXr0ai85s-C0
-      short-id: 906609ffc9e8d9fe
-    flow: xtls-rprx-vision
-  - name: fr-1-⬆️UpdateinGooglePlay·France-50.7.155.172-2092
-    type: vless
-    server: 50.7.155.172
-    port: 2092
-    uuid: f4b8f2b5-33d5-4d96-899d-b33a9f329dac
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
-      short-id: 716b7eba38125f3a
-    flow: xtls-rprx-vision
-  - name: fr-1-⬆️UpdateinGooglePlay·France-50.7.226.212-2092
-    type: vless
-    server: 50.7.226.212
-    port: 2092
-    uuid: f4b8f2b5-33d5-4d96-899d-b33a9f329dac
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
-      short-id: 716b7eba38125f3a
-    flow: xtls-rprx-vision
-  - name: de-1-⬆️UpdateinGooglePlay·Germany-50.7.156.126-443
-    type: vless
-    server: 50.7.156.126
-    port: 443
-    uuid: 86cd1755-51e5-4b72-a720-57c92df687b7
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs
-      short-id: 55986a94e2228791
-    flow: xtls-rprx-vision
-  - name: de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.212-2083
-    type: vless
-    server: 50.7.86.212
-    port: 2083
-    uuid: 86cd1755-51e5-4b72-a720-57c92df687b7
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs
-      short-id: 55986a94e2228791
-    flow: xtls-rprx-vision
-  - name: sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-443
-    type: vless
-    server: 67.159.49.35
-    port: 443
-    uuid: f902593b-7cfc-4303-be12-8e1134aa4a76
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34
-      short-id: deccc6fac1ddb0ff
-    flow: xtls-rprx-vision
-  - name: sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.30-2053
-    type: vless
-    server: 67.159.49.30
-    port: 2053
-    uuid: f902593b-7cfc-4303-be12-8e1134aa4a76
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34
-      short-id: deccc6fac1ddb0ff
-    flow: xtls-rprx-vision
-  - name: jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.30-2083
-    type: vless
-    server: 50.7.44.30
-    port: 2083
-    uuid: c987675f-132a-4ae2-b7fa-03330f3cbf17
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk
-      short-id: bb472a184677af64
-    flow: xtls-rprx-vision
-  - name: jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.19-443
-    type: vless
-    server: 50.7.44.19
-    port: 443
-    uuid: c987675f-132a-4ae2-b7fa-03330f3cbf17
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk
-      short-id: bb472a184677af64
-    flow: xtls-rprx-vision
-  - name: hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.5.237-2091
-    type: vless
-    server: 50.7.5.237
-    port: 2091
-    uuid: dea1fe1e-22a4-48a5-b4fe-053eb0941390
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
-      short-id: 08a4b1f473932632
-    flow: xtls-rprx-vision
-  - name: hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.4.251-2091
-    type: vless
-    server: 50.7.4.251
-    port: 2091
-    uuid: dea1fe1e-22a4-48a5-b4fe-053eb0941390
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
-      short-id: 08a4b1f473932632
-    flow: xtls-rprx-vision
-  - name: es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.234-2053
-    type: vless
-    server: 67.159.47.234
-    port: 2053
-    uuid: 6c62b2cb-7c82-4854-b2f7-f3bd0bcf1a57
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI
-      short-id: 3869d49a9a79e06a
-    flow: xtls-rprx-vision
-  - name: es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.133-443
-    type: vless
-    server: 67.159.46.133
-    port: 443
-    uuid: 6c62b2cb-7c82-4854-b2f7-f3bd0bcf1a57
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI
-      short-id: 3869d49a9a79e06a
-    flow: xtls-rprx-vision
-  - name: at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.122-2053
-    type: vless
-    server: 50.7.113.122
-    port: 2053
-    uuid: c5b39f6b-7aa3-442c-9e81-76939112d7a8
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: e4nY-y__EfjXSmeVST7vgUJyR0j7Zad9pNUninHPkEM
-      short-id: 3cd7feab227f8d96
-    flow: xtls-rprx-vision
-  - name: at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.124-443
-    type: vless
-    server: 50.7.113.124
-    port: 443
-    uuid: c5b39f6b-7aa3-442c-9e81-76939112d7a8
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: e4nY-y__EfjXSmeVST7vgUJyR0j7Zad9pNUninHPkEM
-      short-id: 3cd7feab227f8d96
-    flow: xtls-rprx-vision
-  - name: uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.155.170-2053
-    type: vless
-    server: 50.7.155.170
-    port: 2053
-    uuid: 11c41630-458e-4023-b9bf-3b83ad50c5d0
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: U0h1jlGMvdXZLuKf8RuQEVWmxGfsjmQjMI0WT1O0ICc
-      short-id: e7eca2c6a59cdc56
-    flow: xtls-rprx-vision
-  - name: uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.212-2053
-    type: vless
-    server: 50.7.226.212
-    port: 2053
-    uuid: 11c41630-458e-4023-b9bf-3b83ad50c5d0
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: U0h1jlGMvdXZLuKf8RuQEVWmxGfsjmQjMI0WT1O0ICc
-      short-id: e7eca2c6a59cdc56
-    flow: xtls-rprx-vision
-  - name: pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.36-2083
-    type: vless
-    server: 50.7.248.36
-    port: 2083
-    uuid: 8705a7d1-4cd2-4277-9ddb-9f500a5887e2
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: mmLAlN3lSwT6PACLAU8UM7kq5WwLgxQu_-sxBUanQhE
-      short-id: 485421c2865b7314
-    flow: xtls-rprx-vision
-  - name: pl-1-⬆️UpdateinGooglePlay·Poland-50.7.249.20-443
-    type: vless
-    server: 50.7.249.20
-    port: 443
-    uuid: 8705a7d1-4cd2-4277-9ddb-9f500a5887e2
-    udp: true
-    tls: true
-    network: tcp
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: mmLAlN3lSwT6PACLAU8UM7kq5WwLgxQu_-sxBUanQhE
-      short-id: 485421c2865b7314
-    flow: xtls-rprx-vision
-  - name: ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.236-443
+  - name: fr-1-⬆️UpdateinGooglePlay·France-50.7.5.236-2092
     type: vless
     server: 50.7.5.236
+    port: 2092
+    uuid: 4a5c68b2-944e-4d77-a54b-87113e3800bb
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
+      short-id: 716b7eba38125f3a
+    flow: xtls-rprx-vision
+  - name: fr-1-⬆️UpdateinGooglePlay·France-50.7.4.254-2092
+    type: vless
+    server: 50.7.4.254
+    port: 2092
+    uuid: 4a5c68b2-944e-4d77-a54b-87113e3800bb
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
+      short-id: 716b7eba38125f3a
+    flow: xtls-rprx-vision
+  - name: de-1-⬆️UpdateinGooglePlay·Germany-50.7.156.125-2053
+    type: vless
+    server: 50.7.156.125
+    port: 2053
+    uuid: f63f8d0e-84cc-445e-8add-c40f4b00bbe9
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs
+      short-id: 55986a94e2228791
+    flow: xtls-rprx-vision
+  - name: de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.213-443
+    type: vless
+    server: 50.7.86.213
     port: 443
-    uuid: 5b54880e-ec46-4cb3-8850-503207060714
+    uuid: f63f8d0e-84cc-445e-8add-c40f4b00bbe9
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs
+      short-id: 55986a94e2228791
+    flow: xtls-rprx-vision
+  - name: sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.29-2053
+    type: vless
+    server: 67.159.49.29
+    port: 2053
+    uuid: 1063d70d-4959-4d16-bbf6-cf56dadca466
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34
+      short-id: deccc6fac1ddb0ff
+    flow: xtls-rprx-vision
+  - name: sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.38-2083
+    type: vless
+    server: 67.159.49.38
+    port: 2083
+    uuid: 1063d70d-4959-4d16-bbf6-cf56dadca466
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34
+      short-id: deccc6fac1ddb0ff
+    flow: xtls-rprx-vision
+  - name: jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.26-2053
+    type: vless
+    server: 50.7.44.26
+    port: 2053
+    uuid: f86fef0e-0a34-4a07-8da1-0cfa234df5fb
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk
+      short-id: bb472a184677af64
+    flow: xtls-rprx-vision
+  - name: jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.29-2053
+    type: vless
+    server: 50.7.44.29
+    port: 2053
+    uuid: f86fef0e-0a34-4a07-8da1-0cfa234df5fb
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk
+      short-id: bb472a184677af64
+    flow: xtls-rprx-vision
+  - name: hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.4.254-2091
+    type: vless
+    server: 50.7.4.254
+    port: 2091
+    uuid: 0f53d51d-7a8d-4b38-8076-f8f7ab67e244
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
+      short-id: 08a4b1f473932632
+    flow: xtls-rprx-vision
+  - name: hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.5.238-2091
+    type: vless
+    server: 50.7.5.238
+    port: 2091
+    uuid: 0f53d51d-7a8d-4b38-8076-f8f7ab67e244
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
+      short-id: 08a4b1f473932632
+    flow: xtls-rprx-vision
+  - name: es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.238-2083
+    type: vless
+    server: 67.159.47.238
+    port: 2083
+    uuid: 22e53ca7-956b-44ac-aebf-7966aa4f99a2
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI
+      short-id: 3869d49a9a79e06a
+    flow: xtls-rprx-vision
+  - name: es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.235-2053
+    type: vless
+    server: 67.159.47.235
+    port: 2053
+    uuid: 22e53ca7-956b-44ac-aebf-7966aa4f99a2
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI
+      short-id: 3869d49a9a79e06a
+    flow: xtls-rprx-vision
+  - name: at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.126-2053
+    type: vless
+    server: 50.7.113.126
+    port: 2053
+    uuid: fb31b811-1b83-4d84-b767-d278c6252682
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: e4nY-y__EfjXSmeVST7vgUJyR0j7Zad9pNUninHPkEM
+      short-id: 3cd7feab227f8d96
+    flow: xtls-rprx-vision
+  - name: at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.126-2083
+    type: vless
+    server: 50.7.113.126
+    port: 2083
+    uuid: fb31b811-1b83-4d84-b767-d278c6252682
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: e4nY-y__EfjXSmeVST7vgUJyR0j7Zad9pNUninHPkEM
+      short-id: 3cd7feab227f8d96
+    flow: xtls-rprx-vision
+  - name: uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.214-2083
+    type: vless
+    server: 50.7.226.214
+    port: 2083
+    uuid: 7368bbcd-0ce1-47cb-8631-04e115be0b6c
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: U0h1jlGMvdXZLuKf8RuQEVWmxGfsjmQjMI0WT1O0ICc
+      short-id: e7eca2c6a59cdc56
+    flow: xtls-rprx-vision
+  - name: uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.210-2083
+    type: vless
+    server: 50.7.226.210
+    port: 2083
+    uuid: 7368bbcd-0ce1-47cb-8631-04e115be0b6c
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: U0h1jlGMvdXZLuKf8RuQEVWmxGfsjmQjMI0WT1O0ICc
+      short-id: e7eca2c6a59cdc56
+    flow: xtls-rprx-vision
+  - name: pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.34-2053
+    type: vless
+    server: 50.7.248.34
+    port: 2053
+    uuid: 5d599048-62fe-4480-b502-d23bc6b0ecc2
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: mmLAlN3lSwT6PACLAU8UM7kq5WwLgxQu_-sxBUanQhE
+      short-id: 485421c2865b7314
+    flow: xtls-rprx-vision
+  - name: pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.36-443
+    type: vless
+    server: 50.7.248.36
+    port: 443
+    uuid: 5d599048-62fe-4480-b502-d23bc6b0ecc2
+    udp: true
+    tls: true
+    network: tcp
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: mmLAlN3lSwT6PACLAU8UM7kq5WwLgxQu_-sxBUanQhE
+      short-id: 485421c2865b7314
+    flow: xtls-rprx-vision
+  - name: ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.238-443
+    type: vless
+    server: 50.7.5.238
+    port: 443
+    uuid: 1f2a6b54-7596-4d4c-832c-425e88422b0c
     udp: true
     tls: true
     network: tcp
@@ -349,11 +349,11 @@ proxies:
       public-key: fJw02yzbQePm9Wprie9FQQWrHXUDXy6qT_wnQJeo2Bs
       short-id: 03bb0485dcaf0d54
     flow: xtls-rprx-vision
-  - name: ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.236-2053
+  - name: ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.238-2053
     type: vless
-    server: 50.7.5.236
+    server: 50.7.5.238
     port: 2053
-    uuid: 5b54880e-ec46-4cb3-8850-503207060714
+    uuid: 1f2a6b54-7596-4d4c-832c-425e88422b0c
     udp: true
     tls: true
     network: tcp
@@ -372,32 +372,32 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.155.172-2088
-      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.226.214-2088
-      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.253-2093
-      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.5.234-2093
+      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.5.234-2088
+      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.5.235-2088
+      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.252-2093
+      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.250-2093
+      - nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.4.251-2087
       - nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.5.236-2087
-      - nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.5.237-2087
-      - fr-1-⬆️UpdateinGooglePlay·France-50.7.155.172-2092
-      - fr-1-⬆️UpdateinGooglePlay·France-50.7.226.212-2092
-      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.156.126-443
-      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.212-2083
-      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-443
-      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.30-2053
-      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.30-2083
-      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.19-443
-      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.5.237-2091
-      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.4.251-2091
-      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.234-2053
-      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.133-443
-      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.122-2053
-      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.124-443
-      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.155.170-2053
-      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.212-2053
-      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.36-2083
-      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.249.20-443
-      - ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.236-443
-      - ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.236-2053
+      - fr-1-⬆️UpdateinGooglePlay·France-50.7.5.236-2092
+      - fr-1-⬆️UpdateinGooglePlay·France-50.7.4.254-2092
+      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.156.125-2053
+      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.213-443
+      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.29-2053
+      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.38-2083
+      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.26-2053
+      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.29-2053
+      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.4.254-2091
+      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.5.238-2091
+      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.238-2083
+      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.235-2053
+      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.126-2053
+      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.126-2083
+      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.214-2083
+      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.210-2083
+      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.34-2053
+      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.36-443
+      - ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.238-443
+      - ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.238-2053
   - name: 📍 AT
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -406,8 +406,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.122-2053
-      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.124-443
+      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.126-2053
+      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.126-2083
   - name: 📍 CA
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -416,8 +416,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.253-2093
-      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.5.234-2093
+      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.252-2093
+      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.250-2093
   - name: 📍 DE
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -426,8 +426,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.156.126-443
-      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.212-2083
+      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.156.125-2053
+      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.213-443
   - name: 📍 ES
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -436,8 +436,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.234-2053
-      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.133-443
+      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.238-2083
+      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.235-2053
   - name: 📍 FR
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -446,8 +446,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - fr-1-⬆️UpdateinGooglePlay·France-50.7.155.172-2092
-      - fr-1-⬆️UpdateinGooglePlay·France-50.7.226.212-2092
+      - fr-1-⬆️UpdateinGooglePlay·France-50.7.5.236-2092
+      - fr-1-⬆️UpdateinGooglePlay·France-50.7.4.254-2092
   - name: 📍 GB
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -456,8 +456,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.155.170-2053
-      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.212-2053
+      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.214-2083
+      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.210-2083
   - name: 📍 HK
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -466,8 +466,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.5.237-2091
-      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.4.251-2091
+      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.4.254-2091
+      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.5.238-2091
   - name: 📍 IE
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -476,8 +476,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.236-443
-      - ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.236-2053
+      - ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.238-443
+      - ie-1-⬆️UpdateinGooglePlay·Ireland-50.7.5.238-2053
   - name: 📍 JP
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -486,8 +486,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.30-2083
-      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.19-443
+      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.26-2053
+      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.29-2053
   - name: 📍 NL
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -496,8 +496,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
+      - nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.4.251-2087
       - nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.5.236-2087
-      - nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.5.237-2087
   - name: 📍 PL
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -506,8 +506,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.36-2083
-      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.249.20-443
+      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.34-2053
+      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.36-443
   - name: 📍 SG
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -516,8 +516,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-443
-      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.30-2053
+      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.29-2053
+      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.38-2083
   - name: 📍 US
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -526,8 +526,8 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.155.172-2088
-      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.226.214-2088
+      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.5.234-2088
+      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.5.235-2088
   - name: 🌏 asia
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -536,12 +536,12 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.35-443
-      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.30-2053
-      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.30-2083
-      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.19-443
-      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.5.237-2091
-      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.4.251-2091
+      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.29-2053
+      - sg-1-⬆️UpdateinGooglePlay·Singapore-67.159.49.38-2083
+      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.26-2053
+      - jp-1-⬆️UpdateinGooglePlay·Japan-50.7.44.29-2053
+      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.4.254-2091
+      - hk-1-⬆️UpdateinGooglePlay·HongKong-50.7.5.238-2091
   - name: 🌎 west
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -550,23 +550,23 @@ proxy-groups:
     lazy: false
     max-failed-times: 3
     proxies:
-      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.155.172-2088
-      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.226.214-2088
-      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.253-2093
-      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.5.234-2093
+      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.5.234-2088
+      - us-1-⬆️UpdateinGooglePlay·UnitedStates-50.7.5.235-2088
+      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.252-2093
+      - ca-1-⬆️UpdateinGooglePlay·Canada-50.7.4.250-2093
+      - nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.4.251-2087
       - nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.5.236-2087
-      - nl-1-⬆️UpdateinGooglePlay·Netherlands-50.7.5.237-2087
-      - fr-1-⬆️UpdateinGooglePlay·France-50.7.155.172-2092
-      - fr-1-⬆️UpdateinGooglePlay·France-50.7.226.212-2092
-      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.156.126-443
-      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.212-2083
-      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.234-2053
-      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.46.133-443
-      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.122-2053
-      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.124-443
-      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.155.170-2053
-      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.212-2053
-      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.36-2083
-      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.249.20-443
+      - fr-1-⬆️UpdateinGooglePlay·France-50.7.5.236-2092
+      - fr-1-⬆️UpdateinGooglePlay·France-50.7.4.254-2092
+      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.156.125-2053
+      - de-1-⬆️UpdateinGooglePlay·Germany-50.7.86.213-443
+      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.238-2083
+      - es-1-⬆️UpdateinGooglePlay·Spain-67.159.47.235-2053
+      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.126-2053
+      - at-1-⬆️UpdateinGooglePlay·Austria-50.7.113.126-2083
+      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.214-2083
+      - uk-1-⬆️UpdateinGooglePlay·UnitedKingdom-50.7.226.210-2083
+      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.34-2053
+      - pl-1-⬆️UpdateinGooglePlay·Poland-50.7.248.36-443
 rules:
   - MATCH,auto
